@@ -70,6 +70,7 @@ public Teste () {
 	
 	public static void main(String[] args) {
 Teste t1 = new Teste();
+Teste t2 = new Teste();
 		
 		
 		
