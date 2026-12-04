@@ -66,14 +66,13 @@ public Teste () {
 	telaInicial.setLayout(new BorderLayout());
 	telaInicial.add(PainelIiniciao, BorderLayout.NORTH);
 	telaInicial.pack();
+	// composicao (compor um inteiro) dependente
+	// agregacao (agrega algo ja completo) independente
 }
 	
 	public static void main(String[] args) {
 Teste t1 = new Teste();
 Teste t2 = new Teste();
-		
-		
-		
 		
 
 	}
@@ -82,7 +81,7 @@ Teste t2 = new Teste();
 	public void actionPerformed(ActionEvent e) {
 		if(e.getSource() == btnExibir) {
 			JOptionPane.showMessageDialog(telaInicial, "Bota exibir");
-			
+			 
 		}
 		
 	}
